@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="t d">
+  <title id="t">From idea to sprint-ready</title>
+  <desc id="d">Five steps on one board: ideate, cluster and vote, shape, refine, and prioritize.</desc>
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#02375A" flood-opacity=".09"/></filter>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#037DAE"/></marker>
+  </defs>
+  <style>
+    text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+    .ttl{font-size:26px;font-weight:300;fill:#333333}
+    .n{font-size:13px;font-weight:700;fill:#FFFFFF}
+    .h{font-size:17px;font-weight:600;fill:#333333}
+    .p{font-size:12.5px;fill:#425563}
+    .sm{font-size:10.5px;fill:#333333}
+    .mono{font-family:ui-monospace,Consolas,monospace;font-size:10.5px;fill:#425563}
+    .foot{font-size:14px;fill:#425563}
+  </style>
+  <rect width="1280" height="400" rx="24" fill="#F7F7F7"/>
+  <text x="40" y="52" class="ttl">From idea to sprint-ready, on one board</text>
+
+  <g id="cards" filter="url(#sh)" fill="#FFFFFF" stroke="#E1E6EA">
+    <rect x="40" y="78" width="220" height="262" rx="10"/>
+    <rect x="290" y="78" width="220" height="262" rx="10"/>
+    <rect x="540" y="78" width="220" height="262" rx="10"/>
+    <rect x="790" y="78" width="220" height="262" rx="10"/>
+    <rect x="1040" y="78" width="200" height="262" rx="10"/>
+  </g>
+  <g stroke="#037DAE" stroke-width="2" fill="none" marker-end="url(#ah)">
+    <path d="M262 150 L286 150"/><path d="M512 150 L536 150"/><path d="M762 150 L786 150"/><path d="M1012 150 L1036 150"/>
+  </g>
+
+  <!-- 1 Ideate -->
+  <circle cx="68" cy="108" r="13" fill="#037DAE"/><text x="68" y="113" text-anchor="middle" class="n">1</text>
+  <text x="90" y="114" class="h">Ideate</text>
+  <text x="56" y="146" class="p">Silent brainstorm with a timer.</text>
+  <text x="56" y="164" class="p">AI seeds ideas. Nobody anchors</text>
+  <text x="56" y="182" class="p">on the first idea.</text>
+  <rect x="58" y="204" width="84" height="62" rx="3" fill="#FBF1C4"/><text x="66" y="224" class="sm">Guided setup</text>
+  <rect x="152" y="210" width="90" height="62" rx="3" fill="#E2EBD6"/><text x="197" y="244" text-anchor="middle" class="sm" fill="#4C632C" font-weight="600">hidden</text>
+  <rect x="58" y="274" width="84" height="50" rx="3" fill="#ECDDE6" stroke="#4EC1E0" stroke-width="1.5"/><text x="66" y="294" class="sm">✦ AI idea</text>
+  <rect x="152" y="280" width="90" height="44" rx="3" fill="#D4ECF4"/><text x="160" y="300" class="sm">Templates</text>
+
+  <!-- 2 Cluster & vote -->
+  <circle cx="318" cy="108" r="13" fill="#037DAE"/><text x="318" y="113" text-anchor="middle" class="n">2</text>
+  <text x="340" y="114" class="h">Cluster and vote</text>
+  <text x="306" y="146" class="p">One click groups ideas into</text>
+  <text x="306" y="164" class="p">themes. Private dot voting</text>
+  <text x="306" y="182" class="p">shows what the team values.</text>
+  <text x="308" y="212" class="sm" font-weight="700">Setup friction · 3</text>
+  <rect x="308" y="220" width="86" height="44" rx="3" fill="#FBF1C4"/><g fill="#037DAE"><circle cx="318" cy="254" r="4.5"/><circle cx="330" cy="254" r="4.5"/><circle cx="342" cy="254" r="4.5"/><circle cx="354" cy="254" r="4.5"/></g>
+  <rect x="402" y="220" width="86" height="44" rx="3" fill="#F6DEDA"/><g fill="#037DAE"><circle cx="412" cy="254" r="4.5"/><circle cx="424" cy="254" r="4.5"/></g>
+  <text x="308" y="290" class="sm" font-weight="700">Team templates · 2</text>
+  <rect x="308" y="298" width="86" height="30" rx="3" fill="#D4ECF4"/><g fill="#037DAE"><circle cx="318" cy="318" r="4.5"/></g>
+  <rect x="402" y="298" width="86" height="30" rx="3" fill="#ECDDE6"/>
+
+  <!-- 3 Shape -->
+  <circle cx="568" cy="108" r="13" fill="#037DAE"/><text x="568" y="113" text-anchor="middle" class="n">3</text>
+  <text x="590" y="114" class="h">Shape</text>
+  <text x="556" y="146" class="p">Ask the AI for a brief, an</text>
+  <text x="556" y="164" class="p">impact/effort matrix or a</text>
+  <text x="556" y="182" class="p">timeline. Edit it together.</text>
+  <rect x="558" y="204" width="80" height="120" rx="6" fill="#FFFFFF" stroke="#E1E6EA"/>
+  <rect x="568" y="216" width="50" height="7" rx="3" fill="#333333"/><g fill="#C3CDD5"><rect x="568" y="232" width="60" height="5" rx="2.5"/><rect x="568" y="244" width="54" height="5" rx="2.5"/><rect x="568" y="262" width="40" height="5" rx="2.5"/><rect x="568" y="274" width="58" height="5" rx="2.5"/><rect x="568" y="286" width="48" height="5" rx="2.5"/></g>
+  <rect x="648" y="204" width="96" height="70" rx="6" fill="#FFFFFF" stroke="#E1E6EA"/>
+  <g fill="#EEF3F7"><rect x="654" y="210" width="40" height="27" rx="3"/><rect x="698" y="210" width="40" height="27" rx="3"/><rect x="654" y="241" width="40" height="27" rx="3"/><rect x="698" y="241" width="40" height="27" rx="3"/></g>
+  <rect x="660" y="216" width="20" height="15" rx="2" fill="#FBF1C4"/><rect x="706" y="248" width="20" height="15" rx="2" fill="#D4ECF4"/>
+  <rect x="648" y="282" width="96" height="42" rx="6" fill="#FFFFFF" stroke="#E1E6EA"/>
+  <rect x="656" y="290" width="44" height="9" rx="3" fill="#D4ECF4" stroke="#4EC1E0"/><rect x="684" y="306" width="52" height="9" rx="3" fill="#FCE6BF" stroke="#F7A800"/>
+
+  <!-- 4 Refine -->
+  <circle cx="818" cy="108" r="13" fill="#037DAE"/><text x="818" y="113" text-anchor="middle" class="n">4</text>
+  <text x="840" y="114" class="h">Refine</text>
+  <text x="806" y="146" class="p">Turn cards into stories. AI</text>
+  <text x="806" y="164" class="p">drafts acceptance criteria and</text>
+  <text x="806" y="182" class="p">splits anything over 8 points.</text>
+  <rect x="808" y="202" width="184" height="124" rx="6" fill="#FFFFFF" stroke="#E1E6EA"/>
+  <text x="818" y="220" class="sm" font-weight="700">Guided setup checklist</text>
+  <text x="818" y="236" class="sm" fill="#425563">As a new admin, I want…</text>
+  <text x="818" y="252" class="mono">Given · When · Then</text>
+  <g font-size="10.5">
+    <circle cx="824" cy="270" r="6" fill="#597235"/><text x="824" y="274" text-anchor="middle" fill="#fff" font-size="9">✓</text><text x="836" y="274" class="sm">User story format</text>
+    <circle cx="824" cy="288" r="6" fill="#597235"/><text x="824" y="292" text-anchor="middle" fill="#fff" font-size="9">✓</text><text x="836" y="292" class="sm">2+ acceptance criteria</text>
+    <circle cx="824" cy="306" r="6" fill="#597235"/><text x="824" y="310" text-anchor="middle" fill="#fff" font-size="9">✓</text><text x="836" y="310" class="sm">Estimated · 5 points</text>
+  </g>
+
+  <!-- 5 Prioritize -->
+  <circle cx="1068" cy="108" r="13" fill="#037DAE"/><text x="1068" y="113" text-anchor="middle" class="n">5</text>
+  <text x="1090" y="114" class="h">Prioritize</text>
+  <text x="1056" y="146" class="p">Score with WSJF or RICE,</text>
+  <text x="1056" y="164" class="p">then apply the ranking</text>
+  <text x="1056" y="182" class="p">to the backlog.</text>
+  <g>
+    <text x="1058" y="216" class="sm">Guided setup</text><text x="1224" y="216" text-anchor="end" class="mono">5.2</text>
+    <rect x="1058" y="222" width="166" height="7" rx="3.5" fill="#E7E7E7"/><rect x="1058" y="222" width="150" height="7" rx="3.5" fill="#037DAE"/>
+    <text x="1058" y="252" class="sm">Invite in 2 steps</text><text x="1224" y="252" text-anchor="end" class="mono">3.7</text>
+    <rect x="1058" y="258" width="166" height="7" rx="3.5" fill="#E7E7E7"/><rect x="1058" y="258" width="107" height="7" rx="3.5" fill="#037DAE"/>
+    <text x="1058" y="288" class="sm">Team templates</text><text x="1224" y="288" text-anchor="end" class="mono">2.1</text>
+    <rect x="1058" y="294" width="166" height="7" rx="3.5" fill="#E7E7E7"/><rect x="1058" y="294" width="61" height="7" rx="3.5" fill="#037DAE"/>
+    <text x="1058" y="322" class="sm" fill="#4C632C" font-weight="700">Ready for sprint planning</text>
+  </g>
+
+  <text x="40" y="374" class="foot">Every step stays linked: canvas cards and backlog items share titles, points and status.</text>
+</svg>

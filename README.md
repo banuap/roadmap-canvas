@@ -1,8 +1,72 @@
+<p align="center"><img src="docs/hero.svg" alt="Roadmap Canvas: from idea to sprint-ready backlog, with your team and an AI teammate on the same board" width="100%"></p>
+
 # Roadmap Canvas
 
-A collaborative whiteboard where your team and an AI teammate build product roadmaps, concept reviews, technical designs and process maps together. The AI's cursor builds each board live, and everyone on the board watches it happen, sees each other's cursors, and can edit, comment, vote and drag.
+**A product owner workbench.** Run a brainstorm, shape ideas on a shared canvas, turn the winners into Scrum stories that meet your Definition of Ready, and rank them with WSJF or RICE, all on one board, live with your team. An AI teammate helps at every step, and nothing it suggests changes your board until you approve it.
 
-Runs entirely on your own computer: **Next.js + a WebSocket server + SQLite**. The only outside service is the AI model that plans boards: **Gemini 3.6 Flash** by default, or Claude if you prefer.
+<p align="center"><img src="docs/workflow.svg" alt="Five steps on one board: ideate, cluster and vote, shape, refine, prioritize" width="100%"></p>
+
+## Why it exists
+
+Product owners usually spread this work across a whiteboard tool, a tracker and a spreadsheet, and the links between them get lost. Roadmap Canvas keeps the whole path, from a sticky note to a sprint-ready story, in one place:
+
+| Step | What you do | How the app helps |
+|---|---|---|
+| **Ideate** | Run a timed brainstorm on a "How might we…" question | Silent mode hides ideas until reveal so nobody anchors on the first one. The AI can seed ideas. |
+| **Cluster and vote** | Group ideas and pick the strongest | One-click AI clustering into themes. Private dot voting with a fixed number of dots each. |
+| **Shape** | Work the idea out visually | Ask the AI for a brief, an impact/effort matrix, a timeline, an architecture sketch or a process map. Edit it together in real time. |
+| **Refine** | Write stories the team can build | Cards become linked stories. The AI drafts "As a… I want… so that…" stories, Given/When/Then criteria and estimates, and splits anything over 8 points. A Definition of Ready checklist shows what's missing. |
+| **Prioritize** | Decide what's next | Score with WSJF or RICE, see value vs effort, then apply the ranking to the backlog. |
+
+## AI with guardrails
+
+- **You approve every change.** Story rewrites, splits and epic breakdowns are previewed, and only applied when you click Apply.
+- **Private stays private.** Ideas hidden during a silent brainstorm are never sent to the AI or to other people's browsers. The server enforces this.
+- **Validated output.** Every AI response is checked and cleaned before anything reaches the board.
+- **Your choice of model.** Gemini 3.6 Flash by default, or Claude. API keys stay on the server.
+
+## How it works
+
+```mermaid
+flowchart LR
+  subgraph Browser["Each teammate's browser"]
+    UI["Canvas · Backlog · Prioritize · Brainstorm"]
+  end
+  subgraph Server["Your computer: node server.mjs"]
+    Next["Next.js pages and API<br/>sign-in, boards, AI routes"]
+    Hub["Live hub (WebSocket)<br/>items, cursors, votes, sessions"]
+    DB[("SQLite<br/>data/roadmap.db")]
+  end
+  AI["Gemini or Claude API"]
+  UI -->|HTTP| Next
+  UI <-->|live updates| Hub
+  Next --> DB
+  Hub --> DB
+  Next -->|board plans, stories, ideas, themes| AI
+```
+
+Everything runs on one machine: no cloud database and no accounts outside your server. The AI model is the only outside service.
+
+## Screenshots
+
+<!-- Add real screenshots here once you've captured them (see "Capturing screenshots" below):
+<p>
+  <img src="docs/screenshots/brainstorm.png" alt="Silent brainstorm with dot voting" width="49%">
+  <img src="docs/screenshots/backlog.png" alt="Ranked backlog with Definition of Ready" width="49%">
+</p>
+<p>
+  <img src="docs/screenshots/story-editor.png" alt="Story editor with AI-written acceptance criteria" width="49%">
+  <img src="docs/screenshots/prioritize.png" alt="WSJF scoring and value vs effort chart" width="49%">
+</p>
+-->
+
+_Screenshots coming soon._ The images above are illustrations of the workflow.
+
+### Capturing screenshots
+
+1. Start the app and build a demo board with realistic but non-confidential content.
+2. Capture four views at about 1440 × 900: a brainstorm in the voting step, the Backlog tab, the story editor with acceptance criteria, and the Prioritize tab.
+3. Save them as PNGs in `docs/screenshots/` using the names in the comment above, then remove the `<!--` and `-->` lines around the Screenshots block.
 
 ## Requirements
 
