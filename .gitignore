@@ -1,0 +1,20 @@
+# dependencies and build output
+node_modules
+.next
+
+# secrets: every env file except the blank template
+.env*
+!.env.example
+
+# local database (boards, accounts, sessions)
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

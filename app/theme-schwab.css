@@ -1,0 +1,70 @@
+/* Schwab-inspired theme, using colors from Schwab's Beacon design system.
+   Core Blue #00A0DF · Digital Core Blue #037DAE (accessible) · Link Blue #026D97 · Dark Gray #425563
+   Text Gray #333333 · Background Gray #F7F7F7 · Actionable Gray #E5EBF1 · Line Gray #E7E7E7
+   Chart sequence: True Blue, Capri, Orange, Cayenne, Purple, Leaf Green (white-copy variants for text). */
+:root{
+  --bg:#F7F7F7; --glow1:#DDF0F8; --glow2:#EEF2F5; --glow3:#E5EBF1;
+  --rim:#FFFFFF; --rim-edge:#E7E7E7; --canvas:#F2F5F7; --dot:#C3CDD5;
+  --card:#FFFFFF; --card-edge:#E1E6EA; --ink:#333333; --ink-2:#425563; --ink-3:#5B6E7A; --line:#E7E7E7;
+  --accent:#037DAE; --accent-ink:#FFFFFF; --accent-soft:#E3F2F9;
+  --agent:#4EC1E0; --agent-ink:#02375A;
+  --q:#EEF3F7;
+  --s-yellow:#FBF1C4; --s-pink:#F6DEDA; --s-mint:#E2EBD6; --s-sky:#D4ECF4; --s-lilac:#ECDDE6; --s-ink:#333333;
+  --b-blue:#D4ECF4; --b-blue-e:#4EC1E0; --b-orange:#FCE6BF; --b-orange-e:#F7A800; --b-green:#E2EBD6; --b-green-e:#7A9C49;
+  --b-violet:#ECDDE6; --b-violet-e:#994473; --b-rose:#F6DEDA; --b-rose-e:#C86C61;
+  --c-blue:#037DAE; --c-violet:#994473; --c-teal:#1B7C97; --c-amber:#B95E04; --c-rose:#BF5549;
+  --hi:#F8E1DE; --hi-ink:#9E3B30; --md:#FBEBCB; --md-ink:#8A4703; --lo:#E2EBD6; --lo-ink:#4C632C;
+  --ok:#597235; --risk:#BF5549;
+  --shadow:0 1px 2px rgba(2,55,90,.06),0 8px 22px rgba(2,55,90,.08);
+  --f-display:"Source Sans 3",ui-sans-serif,system-ui,"Segoe UI",Arial,sans-serif;
+  --f-body:"Source Sans 3",ui-sans-serif,system-ui,"Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0D1A24; --glow1:#0F2C3D; --glow2:#111F2A; --glow3:#14283A;
+  --rim:#12212D; --rim-edge:#223646; --canvas:#11202B; --dot:#2C4253;
+  --card:#162837; --card-edge:#243A4B; --ink:#EEF3F7; --ink-2:#B9C7D2; --ink-3:#8799A8; --line:#243A4B;
+  --accent:#40B8E7; --accent-ink:#02263A; --accent-soft:#0F3550;
+  --agent:#4EC1E0; --agent-ink:#02263A;
+  --q:#1B3042;
+  --s-yellow:#4D4724; --s-pink:#4D2C2A; --s-mint:#2F3D25; --s-sky:#173E52; --s-lilac:#3E2738; --s-ink:#F3F6F8;
+  --b-blue:#173E52; --b-blue-e:#4EC1E0; --b-orange:#4A3810; --b-orange-e:#F7A800; --b-green:#2F3D25; --b-green-e:#9DAE88;
+  --b-violet:#3E2738; --b-violet-e:#C98AAE; --b-rose:#4D2C2A; --b-rose-e:#E09A90;
+  --c-blue:#40B8E7; --c-violet:#D79CBE; --c-teal:#4EC1E0; --c-amber:#F7A800; --c-rose:#E8968B;
+  --hi:#4A2421; --hi-ink:#F2A79D; --md:#4A3510; --md-ink:#F5C46A; --lo:#2B3A22; --lo-ink:#B5CC96;
+  --ok:#7A9C49; --risk:#E8968B;
+  --shadow:0 1px 2px rgba(0,0,0,.35),0 10px 26px rgba(0,0,0,.4); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0D1A24; --glow1:#0F2C3D; --glow2:#111F2A; --glow3:#14283A;
+  --rim:#12212D; --rim-edge:#223646; --canvas:#11202B; --dot:#2C4253;
+  --card:#162837; --card-edge:#243A4B; --ink:#EEF3F7; --ink-2:#B9C7D2; --ink-3:#8799A8; --line:#243A4B;
+  --accent:#40B8E7; --accent-ink:#02263A; --accent-soft:#0F3550;
+  --agent:#4EC1E0; --agent-ink:#02263A;
+  --q:#1B3042;
+  --s-yellow:#4D4724; --s-pink:#4D2C2A; --s-mint:#2F3D25; --s-sky:#173E52; --s-lilac:#3E2738; --s-ink:#F3F6F8;
+  --b-blue:#173E52; --b-blue-e:#4EC1E0; --b-orange:#4A3810; --b-orange-e:#F7A800; --b-green:#2F3D25; --b-green-e:#9DAE88;
+  --b-violet:#3E2738; --b-violet-e:#C98AAE; --b-rose:#4D2C2A; --b-rose-e:#E09A90;
+  --c-blue:#40B8E7; --c-violet:#D79CBE; --c-teal:#4EC1E0; --c-amber:#F7A800; --c-rose:#E8968B;
+  --hi:#4A2421; --hi-ink:#F2A79D; --md:#4A3510; --md-ink:#F5C46A; --lo:#2B3A22; --lo-ink:#B5CC96;
+  --ok:#7A9C49; --risk:#E8968B;
+  --shadow:0 1px 2px rgba(0,0,0,.35),0 10px 26px rgba(0,0,0,.4); color-scheme:dark}
+
+/* Calmer, flatter backdrop instead of the pink/yellow glow */
+body{background-image:radial-gradient(60% 45% at 90% 10%,var(--glow1),transparent 70%),radial-gradient(50% 40% at 5% 100%,var(--glow3),transparent 70%)}
+
+/* Schwab-style type: light large headings, bold CTAs */
+h1{font-weight:300;letter-spacing:-.01em}
+.boards-head h2,.wb-head h2,.auth-card h2{font-weight:400}
+.brandmark,.title,.b-title,.b-boardtitle,.bs-title,.se-title,.bs-qbig,.doc .h,.b-doc .h,.empty-boards b,.wb-empty b,.b-empty b{font-weight:600;letter-spacing:0}
+.btn{font-weight:700;border-radius:4px}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.primary:hover:not(:disabled){background:#026D97}
+.btn.ghost{border-color:var(--accent);color:var(--accent)}
+.logo-dot{border-radius:6px;background:var(--accent);color:#fff}
+.tab,.ai-chip,.wb-chip,.b-tabs,.b-tabs button,.wb-seg,.wb-seg button{border-radius:6px}
+.wb-chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.b-tabs button[aria-selected="true"]{box-shadow:inset 0 -2px 0 var(--accent)}
+.card,.b-card,.board-tile,.auth-card,.wb-list,.pz-tablewrap,.pz-chart{border-radius:8px}
+.b-card{border-top-width:4px}
+.se-aibtn{border-radius:6px;border-color:var(--agent);background:color-mix(in srgb,var(--agent) 16%,var(--card))}
+a{color:var(--accent)}
+.tab{flex:none}
